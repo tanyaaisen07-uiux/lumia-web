@@ -36,8 +36,8 @@ const translations = {
         'footer.instagram': 'Instagram',
         'footer.whatsapp': 'WhatsApp',
         'footer.copyright': '© {year} LUMIA Flores. Todos los derechos reservados.',
-        'catalog.title': 'Nuestro catálogo',
-        'catalog.subtitle': 'Descubre nuestra colección de arreglos florales únicos',
+        'catalog.title': 'Catálogo',
+        'catalog.subtitle': 'Ramos y arreglos hechos a mano en Madrid. Entrega en 2 horas en toda España.',
         'product.viewDetails': 'Ver detalles',
         'product.defaultName': 'Ramo Elegante',
         'product.defaultDescription': 'Un hermoso arreglo floral que combina rosas rojas, liliums blancos y eucalipto. Perfecto para expresar tus sentimientos más profundos en cualquier ocasión especial.',
@@ -66,7 +66,37 @@ const translations = {
         'checkout.subtotal': 'Subtotal',
         'checkout.delivery': 'Entrega',
         'checkout.free': 'Gratis',
-        'checkout.total': 'Total'
+        'checkout.total': 'Total',
+        'nav.cart': 'Cesta',
+        'topbar': 'Entrega en 2 horas en toda España — Excepto ramos de novia',
+        'bs.title': 'Más vendidos',
+        'bs.sub': 'Los ramos que más regalan nuestros clientes esta semana',
+        'bs.all': 'Ver todo el catálogo',
+        'news.title': 'Suscríbete y recibe novedades y ofertas exclusivas',
+        'news.placeholder': 'tu@email.com',
+        'news.button': 'Suscribirse',
+        'news.ok': '¡Gracias! Te escribiremos pronto.',
+        'footer.write': 'Escríbenos',
+        'footer.contact': 'Contacto',
+        'footer.case': 'Proyecto de Aisen Studio · Ver el caso',
+        'product.back': '← Volver al catálogo',
+        'product.more': 'Ver más ramos',
+        'product.note': 'Garantía de frescura: solo utilizamos flores cortadas el mismo día, seleccionadas a mano para tu ramo.',
+        'club.hello': 'Hola, María',
+        'club.points': 'TUS PUNTOS',
+        'club.level': 'Nivel Jardín · 260 pts para tu próximo ramo',
+        'club.rewards': 'RECOMPENSAS',
+        'club.r1': 'Ramo de Rosas Burdeos',
+        'club.r2': 'Ramo Primaveral',
+        'club.r2s': 'Envío gratis · 300 pts',
+        'club.cta': 'CANJEAR PUNTOS',
+        'club.title': 'Únete a Lumia Club',
+        'club.text': 'Descarga nuestra app y accede a colecciones exclusivas, gestiona tus fechas especiales con recordatorios personalizados y disfruta de ventajas solo para miembros.',
+        'badge1': 'Flores 100% frescas',
+        'badge2': 'Entrega garantizada',
+        'badge3': 'Premio mejor floristería 2025',
+        'badge4': 'Pago 100% seguro',
+        'badge5': 'Hecho a mano en Madrid'
     },
     en: {
         'nav.home': 'Home',
@@ -100,8 +130,8 @@ const translations = {
         'footer.instagram': 'Instagram',
         'footer.whatsapp': 'WhatsApp',
         'footer.copyright': '© {year} LUMIA Flores. All rights reserved.',
-        'catalog.title': 'Our Catalog',
-        'catalog.subtitle': 'Discover our collection of unique floral arrangements',
+        'catalog.title': 'Catalog',
+        'catalog.subtitle': 'Bouquets and arrangements made by hand in Madrid. 2-hour delivery across Spain.',
         'product.viewDetails': 'View details',
         'product.defaultName': 'Elegant Bouquet',
         'product.defaultDescription': 'A beautiful floral arrangement combining red roses, white lilies, and eucalyptus. Perfect for expressing your deepest feelings on any special occasion.',
@@ -130,7 +160,37 @@ const translations = {
         'checkout.subtotal': 'Subtotal',
         'checkout.delivery': 'Delivery',
         'checkout.free': 'Free',
-        'checkout.total': 'Total'
+        'checkout.total': 'Total',
+        'nav.cart': 'Cart',
+        'topbar': '2-hour delivery across Spain — except bridal bouquets',
+        'bs.title': 'Best sellers',
+        'bs.sub': 'The bouquets our customers gift most this week',
+        'bs.all': 'View full catalog',
+        'news.title': 'Subscribe for news and exclusive offers',
+        'news.placeholder': 'you@email.com',
+        'news.button': 'Subscribe',
+        'news.ok': 'Thank you! We will be in touch soon.',
+        'footer.write': 'Write to us',
+        'footer.contact': 'Contact',
+        'footer.case': 'A project by Aisen Studio · View the case study',
+        'product.back': '← Back to catalog',
+        'product.more': 'See more bouquets',
+        'product.note': 'Freshness guarantee: we only use flowers cut the same day, hand-picked for your bouquet.',
+        'club.hello': 'Hello, María',
+        'club.points': 'YOUR POINTS',
+        'club.level': 'Garden level · 260 pts to your next bouquet',
+        'club.rewards': 'REWARDS',
+        'club.r1': 'Burgundy Roses Bouquet',
+        'club.r2': 'Spring Bouquet',
+        'club.r2s': 'Free delivery · 300 pts',
+        'club.cta': 'REDEEM POINTS',
+        'club.title': 'Join Lumia Club',
+        'club.text': 'Download our app to access exclusive collections, manage your special dates with personalised reminders and enjoy members-only benefits.',
+        'badge1': '100% fresh flowers',
+        'badge2': 'Guaranteed delivery',
+        'badge3': 'Best florist award 2025',
+        'badge4': '100% secure payment',
+        'badge5': 'Handmade in Madrid'
     }
 };
 
@@ -138,10 +198,10 @@ const translations = {
 const products = [
     {
         id: 1,
-        name: { es: 'Ramo de Rosas Rojas', en: 'Red Roses Bouquet' },
-        description: { es: 'Un clásico atemporal que expresa amor y pasión. Rosas rojas frescas cuidadosamente seleccionadas.', en: 'A timeless classic that expresses love and passion. Fresh red roses carefully selected.' },
+        name: { es: 'Ramo de Rosas Burdeos', en: 'Burgundy Roses Bouquet' },
+        description: { es: 'Un clásico atemporal que expresa amor y pasión. Rosas burdeos con dalias, eucalipto y flores de temporada.', en: 'A timeless classic that expresses love and passion. Burgundy roses with dahlias, eucalyptus and seasonal flowers.' },
         price: 45.00,
-        image: './assets/product1.webp'
+        image: './assets/product31.webp'
     },
     {
         id: 2,
@@ -174,8 +234,8 @@ const products = [
     },
     {
         id: 6,
-        name: { es: 'Ramo de Girasoles', en: 'Sunflower Bouquet' },
-        description: { es: 'Girasoles brillantes que traen alegría y energía positiva a cualquier espacio.', en: 'Bright sunflowers that bring joy and positive energy to any space.' },
+        name: { es: 'Ramo de Rosas Melocotón', en: 'Peach Roses Bouquet' },
+        description: { es: 'Rosas en tono melocotón que traen calidez y alegría a cualquier espacio.', en: 'Peach roses that bring warmth and joy to any space.' },
         price: 35.00,
         image: './assets/product7.webp'
     },
@@ -188,8 +248,8 @@ const products = [
     },
     {
         id: 8,
-        name: { es: 'Ramo de Lavanda', en: 'Lavender Bouquet' },
-        description: { es: 'Lavanda fresca que aporta calma y serenidad con su aroma relajante.', en: 'Fresh lavender that brings calm and serenity with its relaxing aroma.' },
+        name: { es: 'Ramo de Rosas y Eucalipto', en: 'Roses and Eucalyptus Bouquet' },
+        description: { es: 'Rosas en tonos blancos y melocotón con ramas de eucalipto, para un ambiente tranquilo y elegante.', en: 'White and peach roses with eucalyptus branches for a calm, elegant mood.' },
         price: 40.00,
         image: './assets/product9.webp'
     },
@@ -237,15 +297,15 @@ const products = [
     },
     {
         id: 15,
-        name: { es: 'Arreglo Elegante Blanco', en: 'Elegant White Arrangement' },
-        description: { es: 'Flores blancas puras en un arreglo elegante y sofisticado para ocasiones especiales.', en: 'Pure white flowers in an elegant and sophisticated arrangement for special occasions.' },
+        name: { es: 'Arreglo de Otoño', en: 'Autumn Arrangement' },
+        description: { es: 'Flores en tonos ocres, naranjas y burdeos con el calor del otoño.', en: 'Ochre, orange and burgundy flowers with the warmth of autumn.' },
         price: 60.00,
         image: './assets/product16.webp'
     },
     {
         id: 16,
-        name: { es: 'Ramo de Margaritas', en: 'Daisy Bouquet' },
-        description: { es: 'Margaritas frescas y alegres que transmiten simplicidad y felicidad.', en: 'Fresh and cheerful daisies that convey simplicity and happiness.' },
+        name: { es: 'Ramo de Rosas Silvestres', en: 'Wild Roses Bouquet' },
+        description: { es: 'Rosas melocotón con pequeñas flores silvestres, sencillas y con encanto.', en: 'Peach roses with small wildflowers, simple and charming.' },
         price: 28.00,
         image: './assets/product17.webp'
     },
@@ -258,8 +318,8 @@ const products = [
     },
     {
         id: 18,
-        name: { es: 'Ramo de Tulipanes', en: 'Tulip Bouquet' },
-        description: { es: 'Tulipanes vibrantes en múltiples colores que anuncian la llegada de la primavera.', en: 'Vibrant tulips in multiple colors that herald the arrival of spring.' },
+        name: { es: 'Ramo Verde y Blanco', en: 'Green and White Bouquet' },
+        description: { es: 'Flores blancas con toques rosados y mucho verde, un ramo fresco y natural.', en: 'White flowers with touches of pink and plenty of green, a fresh, natural bouquet.' },
         price: 40.00,
         image: './assets/product19.webp'
     },
@@ -286,8 +346,8 @@ const products = [
     },
     {
         id: 22,
-        name: { es: 'Ramo de Orquídeas', en: 'Orchid Bouquet' },
-        description: { es: 'Orquídeas exóticas que añaden un toque de sofisticación y elegancia.', en: 'Exotic orchids that add a touch of sophistication and elegance.' },
+        name: { es: 'Ramo de Calas y Rosas', en: 'Calla Lilies and Roses Bouquet' },
+        description: { es: 'Calas burdeos con rosas blancas y oscuras, un ramo sofisticado y atrevido.', en: 'Burgundy calla lilies with white and dark roses, a sophisticated, daring bouquet.' },
         price: 70.00,
         image: './assets/product23.webp'
     },
@@ -300,8 +360,8 @@ const products = [
     },
     {
         id: 24,
-        name: { es: 'Ramo de Lirios', en: 'Lily Bouquet' },
-        description: { es: 'Lirios elegantes que desprenden un aroma delicado y una belleza única.', en: 'Elegant lilies that exude a delicate aroma and unique beauty.' },
+        name: { es: 'Ramo de Peonías Fucsia', en: 'Fuchsia Peony Bouquet' },
+        description: { es: 'Peonías fucsia de color intenso, perfectas para una ocasión especial.', en: 'Intense fuchsia peonies, perfect for a special occasion.' },
         price: 50.00,
         image: './assets/product25.webp'
     },
@@ -314,8 +374,8 @@ const products = [
     },
     {
         id: 26,
-        name: { es: 'Ramo de Alstroemerias', en: 'Alstroemeria Bouquet' },
-        description: { es: 'Alstroemerias duraderas en colores vibrantes que alegran durante días.', en: 'Long-lasting alstroemerias in vibrant colors that brighten for days.' },
+        name: { es: 'Ramo de Ranúnculos', en: 'Ranunculus Bouquet' },
+        description: { es: 'Ranúnculos en tonos melocotón y crema, delicados y llenos de luz.', en: 'Ranunculus in peach and cream tones, delicate and full of light.' },
         price: 35.00,
         image: './assets/product27.webp'
     },
@@ -328,8 +388,8 @@ const products = [
     },
     {
         id: 28,
-        name: { es: 'Ramo de Crisantemos', en: 'Chrysanthemum Bouquet' },
-        description: { es: 'Crisantemos en múltiples colores que simbolizan longevidad y felicidad.', en: 'Chrysanthemums in multiple colors that symbolize longevity and happiness.' },
+        name: { es: 'Ramo de Peonías Rojas y Blancas', en: 'Red and White Peony Bouquet' },
+        description: { es: 'Peonías rojas y blancas con eucalipto, un contraste cálido y elegante.', en: 'Red and white peonies with eucalyptus, a warm, elegant contrast.' },
         price: 42.00,
         image: './assets/product29.webp'
     },
@@ -345,42 +405,24 @@ const products = [
         name: { es: 'Ramo de Rosas Mixtas', en: 'Mixed Roses Bouquet' },
         description: { es: 'Una combinación armoniosa de rosas en diferentes colores y variedades.', en: 'A harmonious combination of roses in different colors and varieties.' },
         price: 52.00,
-        image: './assets/product31.webp'
+        image: './assets/product1.webp'
     }
 ];
 
 // Initialize
 document.addEventListener('DOMContentLoaded', function() {
-    // Set copyright year
-    const yearElement = document.getElementById('copyright-year');
-    if (yearElement) {
-        yearElement.textContent = new Date().getFullYear();
-    }
-
-    // Initialize language
-    const savedLang = localStorage.getItem('lumia-lang') || 'es';
-    setLanguage(savedLang);
+    // Initialize language (also renders product cards)
+    setLanguage(currentLanguage());
 
     // Language switcher
     const langButtons = document.querySelectorAll('.lang-btn');
     langButtons.forEach(btn => {
         btn.addEventListener('click', function() {
             const lang = this.getAttribute('data-lang');
-            setLanguage(lang);
             localStorage.setItem('lumia-lang', lang);
+            setLanguage(lang);
         });
     });
-
-    // Generate catalog if on catalog page
-    if (document.getElementById('products-grid')) {
-        generateCatalog();
-    }
-
-    // Handle product page
-    if (document.getElementById('product-name')) {
-        loadProduct();
-        initStickyPurchaseBar();
-    }
 
     // Handle checkout form
     const checkoutForm = document.getElementById('checkout-form');
@@ -389,63 +431,45 @@ document.addEventListener('DOMContentLoaded', function() {
         loadCheckoutSummary();
     }
     
-    // Mobile Hamburger Menu Toggle
-    const hamburgerMenu = document.getElementById('hamburger-menu');
-    const mobileMenuOverlay = document.getElementById('mobile-menu-overlay');
-    const body = document.body;
-    
-    if (hamburgerMenu && mobileMenuOverlay) {
-        hamburgerMenu.addEventListener('click', function() {
-            hamburgerMenu.classList.toggle('active');
-            mobileMenuOverlay.classList.toggle('active');
-            body.classList.toggle('menu-open');
-        });
-        
-        // Close menu when clicking on a link
-        const mobileMenuLinks = mobileMenuOverlay.querySelectorAll('.mobile-menu-link');
-        mobileMenuLinks.forEach(link => {
-            link.addEventListener('click', function() {
-                hamburgerMenu.classList.remove('active');
-                mobileMenuOverlay.classList.remove('active');
-                body.classList.remove('menu-open');
-            });
-        });
-        
-        // Close menu when clicking outside
-        mobileMenuOverlay.addEventListener('click', function(e) {
-            if (e.target === mobileMenuOverlay) {
-                hamburgerMenu.classList.remove('active');
-                mobileMenuOverlay.classList.remove('active');
-                body.classList.remove('menu-open');
-            }
+    // Mobile menu
+    const burger = document.getElementById('burger');
+    const menu = document.getElementById('menu');
+    if (burger && menu) {
+        const toggle = open => {
+            menu.classList.toggle('is-open', open);
+            burger.setAttribute('aria-expanded', String(open));
+        };
+        burger.addEventListener('click', () => toggle(!menu.classList.contains('is-open')));
+        menu.addEventListener('click', e => { if (e.target.closest('a')) toggle(false); });
+        document.addEventListener('click', e => { if (!e.target.closest('.lumia-nav')) toggle(false); });
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') toggle(false); });
+    }
+
+    // Newsletter (demo: nothing is sent)
+    const newsletter = document.getElementById('newsletter');
+    if (newsletter) {
+        newsletter.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const ok = document.createElement('p');
+            ok.className = 'lumia-newsletter_ok';
+            ok.setAttribute('role', 'status');
+            ok.setAttribute('data-i18n', 'news.ok');
+            ok.textContent = translations[currentLanguage()]['news.ok'];
+            this.replaceWith(ok);
         });
     }
-    
-    // Mobile Footer Accordion
-    const footerHeadings = document.querySelectorAll('.footer-heading');
-    footerHeadings.forEach(heading => {
-        heading.addEventListener('click', function() {
-            const parent = this.parentElement;
-            const isActive = this.classList.contains('active');
-            
-            // Close all other sections
-            footerHeadings.forEach(h => {
-                if (h !== this) {
-                    h.classList.remove('active');
-                    h.parentElement.classList.remove('active');
-                }
-            });
-            
-            // Toggle current section
-            if (isActive) {
-                this.classList.remove('active');
-                parent.classList.remove('active');
-            } else {
-                this.classList.add('active');
-                parent.classList.add('active');
-            }
+
+    // Scroll reveal for bestseller cards and features
+    if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const io = new IntersectionObserver(entries => entries.forEach(e => {
+            if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); }
+        }), { rootMargin: '0px 0px -10% 0px' });
+        document.querySelectorAll('.lumia-feature').forEach((el, i) => {
+            el.classList.add('reveal');
+            el.style.transitionDelay = (i * 0.1) + 's';
+            io.observe(el);
         });
-    });
+    }
 });
 
 // Language Functions
@@ -475,71 +499,33 @@ function setLanguage(lang) {
         }
     });
 
-    // Update product names and descriptions if on catalog or product page
-    if (document.getElementById('products-grid')) {
-        generateCatalog();
-    }
-    if (document.getElementById('product-name')) {
-        loadProduct();
-    }
-    
-    // Update sticky bar button text
-    const stickyBuyBtn = document.querySelector('.sticky-buy-btn');
-    if (stickyBuyBtn && translations[lang] && translations[lang]['product.buyNow']) {
-        stickyBuyBtn.textContent = translations[lang]['product.buyNow'];
-    }
+    document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+        el.placeholder = translations[lang][el.getAttribute('data-i18n-placeholder')];
+    });
+
+    // Re-render product content in the chosen language
+    renderCards('products-grid', products);
+    renderCards('bestsellers-grid', BESTSELLER_IDS.map(id => products.find(p => p.id === id)), true);
+    if (document.getElementById('product-name')) loadProduct();
 }
 
-// Micro-copy messages for product cards
-const microCopyMessages = {
-    es: [
-        'Flores frescas seleccionadas a mano',
-        'Arreglado con amor y cuidado artesanal',
-        'Entrega el mismo día disponible',
-        'Perfecto para expresar tus sentimientos',
-        'Creado con pasión por nuestros floristas',
-        'Flores que duran y emocionan',
-        'Embalaje elegante incluido',
-        'Selección diaria de las mejores flores'
-    ],
-    en: [
-        'Fresh flowers hand-selected daily',
-        'Arranged with love and artisanal care',
-        'Same-day delivery available',
-        'Perfect for expressing your feelings',
-        'Created with passion by our florists',
-        'Flowers that last and move hearts',
-        'Elegant packaging included',
-        'Daily selection of the finest flowers'
-    ]
-};
+function currentLanguage() {
+    return localStorage.getItem('lumia-lang') === 'en' ? 'en' : 'es';
+}
 
-// Catalog Functions
-function generateCatalog() {
-    const grid = document.getElementById('products-grid');
+// Product cards: catalog and "Más vendidos"
+const BESTSELLER_IDS = [1, 4, 3, 2];
+
+function renderCards(gridId, items, bestsellers) {
+    const grid = document.getElementById(gridId);
     if (!grid) return;
-
-    const currentLang = localStorage.getItem('lumia-lang') || 'es';
-    grid.innerHTML = '';
-
-    products.forEach((product, index) => {
-        const microCopy = microCopyMessages[currentLang][index % microCopyMessages[currentLang].length];
-        const card = document.createElement('div');
-        card.className = 'product-card';
-        card.innerHTML = `
-            <img src="${product.image}" alt="${product.name[currentLang]}" class="product-card-image">
-            <div class="product-card-content">
-                <h3 class="product-card-name">${product.name[currentLang]}</h3>
-                <p class="product-card-description">${product.description[currentLang]}</p>
-                <p class="product-card-microcopy">${microCopy}</p>
-                <div class="product-card-footer">
-                    <span class="product-card-price">€${product.price.toFixed(2)}</span>
-                    <a href="./product.html?id=${product.id}" class="product-card-btn">${currentLang === 'es' ? 'Ver detalles' : 'View details'}</a>
-                </div>
-            </div>
-        `;
-        grid.appendChild(card);
-    });
+    const lang = currentLanguage();
+    grid.innerHTML = items.map((p, i) => `
+        <a href="./product.html?id=${p.id}" class="lumia-bs_card"${bestsellers ? ` data-event="bestseller_clicked" data-product-id="${p.id}" data-position="${i + 1}" data-price="${p.price}"` : ''}>
+            <div class="lumia-bs_media">${bestsellers && i === 0 ? '<span class="lumia-bs_badge">Top</span>' : ''}<img src="${p.image}" alt="${p.name[lang]}" class="lumia-bs_img" loading="lazy" width="900" height="1125"></div>
+            <h3 class="lumia-bs_name">${p.name[lang]}</h3>
+            <div class="lumia-bs_row"><span class="lumia-bs_price">€${p.price.toFixed(2)}</span><span class="lumia-bs_cta">${translations[lang]['product.viewDetails']}</span></div>
+        </a>`).join('');
 }
 
 // Product Page Functions
@@ -547,7 +533,7 @@ function loadProduct() {
     const urlParams = new URLSearchParams(window.location.search);
     const productId = parseInt(urlParams.get('id')) || 1;
     const product = products.find(p => p.id === productId) || products[0];
-    const currentLang = localStorage.getItem('lumia-lang') || 'es';
+    const currentLang = currentLanguage();
 
     const nameElement = document.getElementById('product-name');
     const descElement = document.getElementById('product-description');
@@ -562,11 +548,7 @@ function loadProduct() {
         imageElement.alt = product.name[currentLang];
     }
     
-    // Update sticky bar content
-    const stickyName = document.getElementById('sticky-product-name');
-    const stickyPrice = document.getElementById('sticky-product-price');
-    if (stickyName) stickyName.textContent = product.name[currentLang];
-    if (stickyPrice) stickyPrice.textContent = `€${product.price.toFixed(2)}`;
+    document.title = `${product.name[currentLang]} - LUMIA Flores`;
 
     // Store product in sessionStorage for checkout
     sessionStorage.setItem('selectedProduct', JSON.stringify({
@@ -584,7 +566,7 @@ function loadCheckoutSummary() {
     if (Object.keys(productData).length === 0) {
         // Default product if none selected
         const defaultProduct = products[0];
-        const currentLang = localStorage.getItem('lumia-lang') || 'es';
+        const currentLang = currentLanguage();
         productData.id = defaultProduct.id;
         productData.name = defaultProduct.name[currentLang];
         productData.price = defaultProduct.price;
@@ -608,79 +590,4 @@ function handleCheckout(e) {
     e.preventDefault();
     alert('Gracias por tu pedido. Te contactaremos pronto para confirmar los detalles.\n\nThank you for your order. We will contact you soon to confirm the details.');
     // In a real application, this would send data to a server
-}
-
-// Sticky Purchase Bar Functionality (Mobile Only)
-function initStickyPurchaseBar() {
-    const stickyBar = document.getElementById('sticky-purchase-bar');
-    const buyButton = document.querySelector('.product-actions .btn-primary');
-    const whatsappFloat = document.querySelector('.whatsapp-float');
-    
-    if (!stickyBar || !buyButton) return;
-    
-    // Only activate on mobile
-    if (window.innerWidth > 767) {
-        stickyBar.style.display = 'none';
-        return;
-    }
-    
-    // Get the position of the buy button
-    const buyButtonRect = buyButton.getBoundingClientRect();
-    const buyButtonBottom = buyButtonRect.bottom + window.scrollY;
-    
-    let isVisible = false;
-    
-    function handleScroll() {
-        // Only check on mobile
-        if (window.innerWidth > 767) {
-            stickyBar.classList.remove('visible');
-            if (whatsappFloat) {
-                whatsappFloat.style.bottom = '';
-            }
-            return;
-        }
-        
-        const scrollPosition = window.scrollY + window.innerHeight;
-        const shouldShow = scrollPosition > buyButtonBottom + 100; // Show 100px after button
-        
-        if (shouldShow && !isVisible) {
-            stickyBar.classList.add('visible');
-            isVisible = true;
-            // Move WhatsApp button up
-            if (whatsappFloat) {
-                whatsappFloat.style.bottom = '70px';
-            }
-        } else if (!shouldShow && isVisible) {
-            stickyBar.classList.remove('visible');
-            isVisible = false;
-            // Reset WhatsApp button position
-            if (whatsappFloat) {
-                whatsappFloat.style.bottom = '';
-            }
-        }
-    }
-    
-    // Throttle scroll events for performance
-    let scrollTimeout;
-    window.addEventListener('scroll', function() {
-        if (scrollTimeout) {
-            clearTimeout(scrollTimeout);
-        }
-        scrollTimeout = setTimeout(handleScroll, 10);
-    });
-    
-    // Handle window resize
-    window.addEventListener('resize', function() {
-        if (window.innerWidth > 767) {
-            stickyBar.classList.remove('visible');
-            if (whatsappFloat) {
-                whatsappFloat.style.bottom = '';
-            }
-        } else {
-            handleScroll();
-        }
-    });
-    
-    // Initial check
-    handleScroll();
 }

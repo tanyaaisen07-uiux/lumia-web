@@ -3,118 +3,108 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Catálogo de arreglos florales de LUMIA Flores. Flores frescas y hermosas para cada ocasión.">
+    <meta name="description" content="Ramos y arreglos hechos a mano en Madrid. Entrega en 2 horas en toda España.">
     <title>Catálogo - LUMIA Flores</title>
     <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon-16x16.png">
-    <link rel="stylesheet" href="./styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@500&family=Jost:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./lumia.css">
     <script src="./analytics.js"></script>
 </head>
 <body>
-    <!-- Header -->
-    <header class="header">
-        <!-- Tier 1: Top Bar -->
-        <div class="header-top-bar">
-            <p>Entrega en 2 horas en toda España — Excepto ramos de novia</p>
-        </div>
-        
-        <!-- Tier 2: Main Navigation -->
-        <div class="header-main-nav">
-            <nav class="header-nav-left">
-                <a href="./index.html" class="nav-link" data-i18n="nav.home">Inicio</a>
-                <span class="nav-separator">·</span>
-                <a href="./catalog.html" class="nav-link" data-i18n="nav.catalog">Catálogo</a>
+    <header>
+        <div class="lumia-topbar"><p data-i18n="topbar">Entrega en 2 horas en toda España — Excepto ramos de novia</p></div>
+        <div class="lumia-nav">
+            <nav class="lumia-nav_links">
+                <a href="./index.html" class="lumia-nav_link" data-i18n="nav.home">Inicio</a>
+                <a href="./catalog.html" class="lumia-nav_link" data-i18n="nav.catalog">Catálogo</a>
+                <a href="./index.html#about" class="lumia-nav_link" data-i18n="nav.about">Nosotros</a>
             </nav>
-            
-            <a href="./index.html" class="header-logo">
-                <img src="./assets/logo14.webp" alt="LUMIA Flores" class="logo-img">
-            </a>
-            
-            <div class="header-nav-right">
-                <a href="./checkout.html" class="header-cart" aria-label="Carrito">
-                    <svg class="cart-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M3 3H5L5.4 5M7 13H17L21 5H5.4M7 13L5.4 5M7 13L4.7 15.3C4.3 15.7 4.6 16.5 5.1 16.5H17M17 13V17C17 18.1 17.9 19 19 19C20.1 19 21 18.1 21 17V13M9 19.5C9.8 19.5 10.5 20.2 10.5 21C10.5 21.8 9.8 22.5 9 22.5C8.2 22.5 7.5 21.8 7.5 21C7.5 20.2 8.2 19.5 9 19.5ZM20 19.5C20.8 19.5 21.5 20.2 21.5 21C21.5 21.8 20.8 22.5 20 22.5C19.2 22.5 18.5 21.8 18.5 21C18.5 20.2 19.2 19.5 20 19.5Z"/>
-                    </svg>
-                    <span class="cart-badge" id="cart-badge">0</span>
-                </a>
-                <span class="nav-separator">·</span>
-                <div class="language-switcher">
-                    <button class="lang-btn active" data-lang="es">ES</button>
-                    <button class="lang-btn" data-lang="en">EN</button>
-                </div>
+            <a href="./index.html" class="lumia-nav_logo"><img src="./assets/logo14.webp" alt="LUMIA Flores" class="lumia-nav_logo-img" width="573" height="354"></a>
+            <div class="lumia-nav_right">
+                <button type="button" class="lumia-nav_lang lang-btn active" data-lang="es">ES</button>
+                <button type="button" class="lumia-nav_lang lang-btn" data-lang="en">EN</button>
+                <a href="./catalog.html" class="lumia-nav_cart" data-i18n="nav.cart">Cesta</a>
+                <button type="button" class="lumia-burger" id="burger" aria-label="Menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
             </div>
-            
-            <!-- Mobile Hamburger Button -->
-            <button class="hamburger-menu" id="hamburger-menu" aria-label="Menu">
-                <span class="hamburger-line"></span>
-                <span class="hamburger-line"></span>
-                <span class="hamburger-line"></span>
-            </button>
-        </div>
-        
-        <!-- Mobile Menu Overlay -->
-        <div class="mobile-menu-overlay" id="mobile-menu-overlay">
-            <nav class="mobile-menu-nav">
-                <a href="./index.html" class="mobile-menu-link" data-i18n="nav.home">Inicio</a>
-                <a href="./catalog.html" class="mobile-menu-link" data-i18n="nav.catalog">Catálogo</a>
-                <a href="./index.html#about" class="mobile-menu-link" data-i18n="nav.about">Nosotros</a>
+            <nav class="lumia-menu" id="menu">
+                <a href="./index.html" class="lumia-nav_link" data-i18n="nav.home">Inicio</a>
+                <a href="./catalog.html" class="lumia-nav_link" data-i18n="nav.catalog">Catálogo</a>
+                <a href="./index.html#about" class="lumia-nav_link" data-i18n="nav.about">Nosotros</a>
+                <div class="lumia-menu_langs">
+                <button type="button" class="lumia-nav_lang lang-btn active" data-lang="es">ES</button>
+                <button type="button" class="lumia-nav_lang lang-btn" data-lang="en">EN</button>
+                </div>
             </nav>
         </div>
     </header>
-
-    <!-- Catalog Section -->
-    <section class="catalog">
-        <div class="catalog-container">
-            <h2 class="catalog-title" data-i18n="catalog.title">Nuestro catálogo</h2>
-            <p class="catalog-subtitle" data-i18n="catalog.subtitle">Descubre nuestra colección de arreglos florales únicos</p>
-            <div class="catalog-grid" id="products-grid">
-                <!-- Products will be generated by JavaScript -->
+    <section class="lumia-bs lumia-cat">
+        <div class="lumia-bs_inner">
+            <div class="lumia-cat_head">
+                <h1 class="lumia-h2 lumia-cat_title" data-i18n="catalog.title">Catálogo</h1>
+                <p class="lumia-bs_sub" data-i18n="catalog.subtitle">Ramos y arreglos hechos a mano en Madrid. Entrega en 2 horas en toda España.</p>
             </div>
+            <div class="lumia-bs_grid" id="products-grid"></div>
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-brand">
-                    <h3 class="footer-title">LUMIA Flores</h3>
-                    <p class="footer-location" data-i18n="footer.location">Madrid, España</p>
+    <footer class="lumia-footer" id="contact">
+        <div class="lumia-features">
+                <div class="lumia-feature">
+                    <span class="lumia-feature_dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path><path d="M12 15v2"></path></svg></span>
+                    <div class="lumia-feature_title" data-i18n="feature1.title">Pago seguro</div>
+                    <div class="lumia-feature_text" data-i18n="feature1.text">Múltiples métodos de pago seguros y protegidos</div>
                 </div>
-                <div class="footer-links">
-                    <h4 class="footer-heading" data-i18n="footer.navigation">Navegación</h4>
-                    <a href="./index.html" class="footer-link" data-i18n="nav.home">Inicio</a>
-                    <a href="./catalog.html" class="footer-link" data-i18n="nav.catalog">Catálogo</a>
-                    <a href="./index.html#about" class="footer-link" data-i18n="nav.about">Nosotros</a>
+                <div class="lumia-feature">
+                    <span class="lumia-feature_dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"></circle><path d="M12 8v4l2.5 2"></path></svg></span>
+                    <div class="lumia-feature_title" data-i18n="feature2.title">Entrega en 2 horas</div>
+                    <div class="lumia-feature_text" data-i18n="feature2.text">Entrega rápida en toda España</div>
                 </div>
-                <div class="footer-social">
-                    <h4 class="footer-heading" data-i18n="footer.follow">Síguenos</h4>
-                    <a href="https://www.instagram.com/lumia.flores" target="_blank" class="social-link">@lumia.flores</a>
-                    <a href="https://wa.me/34600000000" target="_blank" class="social-link">Escríbenos</a>
+                <div class="lumia-feature">
+                    <span class="lumia-feature_dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-8"></path><path d="M12 13c-3 0-5-2-5-6 2 0 3.5 1 5 3 1.5-2 3-3 5-3 0 4-2 6-5 6z"></path><path d="M12 18c-2 0-3.5-1-4-3"></path><path d="M12 19c2 0 3.5-1 4-3"></path></svg></span>
+                    <div class="lumia-feature_title" data-i18n="feature3.title">Flores frescas diarias</div>
+                    <div class="lumia-feature_text" data-i18n="feature3.text">Seleccionamos las mejores flores cada día</div>
                 </div>
-                <div class="footer-contact">
-                    <h4 class="footer-heading">Contacto</h4>
-                    <a href="https://wa.me/34600000000" target="_blank" class="footer-link">+34 600 000 000</a>
-                    <a href="mailto:info@lumiaflores.com" class="footer-link">info@lumiaflores.com</a>
-                </div>
+        </div>
+        <div class="lumia-newsletter">
+            <div class="lumia-newsletter_title" data-i18n="news.title">Suscríbete y recibe novedades y ofertas exclusivas</div>
+            <form class="lumia-newsletter_form" id="newsletter">
+                <input type="email" class="lumia-newsletter_input" placeholder="tu@email.com" data-i18n-placeholder="news.placeholder" aria-label="Email" required>
+                <button type="submit" class="lumia-newsletter_btn" data-i18n="news.button">Suscribirse</button>
+            </form>
+        </div>
+        <div class="lumia-footer_cols">
+            <div class="lumia-footer_col">
+                <div class="lumia-footer_brand">LUMIA Flores</div>
+                <div class="lumia-footer_text" data-i18n="footer.location">Madrid, España</div>
             </div>
-            <div class="footer-bottom">
-                <p class="copyright" data-i18n="footer.copyright">© <span id="copyright-year"></span> LUMIA Flores. Todos los derechos reservados.</p>
+            <div class="lumia-footer_col">
+                <div class="lumia-footer_label" data-i18n="footer.navigation">Navegación</div>
+                <a href="./index.html" class="lumia-footer_link" data-i18n="nav.home">Inicio</a>
+                <a href="./catalog.html" class="lumia-footer_link" data-i18n="nav.catalog">Catálogo</a>
+                <a href="./index.html#about" class="lumia-footer_link" data-i18n="nav.about">Nosotros</a>
+            </div>
+            <div class="lumia-footer_col">
+                <div class="lumia-footer_label" data-i18n="footer.follow">Síguenos</div>
+                <a href="https://www.instagram.com/lumia.flores" target="_blank" rel="noopener" class="lumia-footer_link">@lumia.flores</a>
+                <a href="https://wa.me/34600000000" target="_blank" rel="noopener" class="lumia-footer_link" data-i18n="footer.write">Escríbenos</a>
+            </div>
+            <div class="lumia-footer_col">
+                <div class="lumia-footer_label" data-i18n="footer.contact">Contacto</div>
+                <a href="https://wa.me/34600000000" target="_blank" rel="noopener" class="lumia-footer_link">+34 600 000 000</a>
+                <a href="mailto:info@lumiaflores.com" class="lumia-footer_link">info@lumiaflores.com</a>
             </div>
         </div>
+        <div class="lumia-footer_copy">
+            <div data-i18n="footer.copyright">© LUMIA Flores. Todos los derechos reservados.</div>
+            <a href="https://tanyaaisen07-uiux.github.io/aisen-studio/en/work/lumia/" class="portfolio-link" data-i18n="footer.case">Proyecto de Aisen Studio · Ver el caso</a>
+        </div>
     </footer>
-
-    <!-- WhatsApp Floating Button -->
-    <a href="https://wa.me/34600000000" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+    <a href="https://wa.me/34600000000" class="lumia-wa" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
             <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
-        </svg>
-    </a>
-
-    <a href="https://tania-aisen.framer.website/cases/lumia" class="portfolio-back" aria-label="Back to portfolio"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span>Portfolio</span></a>
+        </svg></a>
 
     <script src="./script.js"></script>
 </body>

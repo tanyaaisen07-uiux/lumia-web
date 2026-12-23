@@ -7,282 +7,174 @@
     <title>LUMIA Flores - Flores que emocionan</title>
     <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon-16x16.png">
-    <link rel="stylesheet" href="./styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@500&family=Jost:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./lumia.css">
     <script src="./analytics.js"></script>
 </head>
 <body>
-    <!-- Header -->
-    <header class="header">
-        <!-- Tier 1: Top Bar -->
-        <div class="header-top-bar">
-            <p>Entrega en 2 horas en toda España — Excepto ramos de novia</p>
-        </div>
-        
-        <!-- Tier 2: Main Navigation -->
-        <div class="header-main-nav">
-            <nav class="header-nav-left">
-                <a href="./index.html" class="nav-link" data-i18n="nav.home">Inicio</a>
-                <span class="nav-separator">·</span>
-                <a href="./catalog.html" class="nav-link" data-i18n="nav.catalog">Catálogo</a>
+    <header>
+        <div class="lumia-topbar"><p data-i18n="topbar">Entrega en 2 horas en toda España — Excepto ramos de novia</p></div>
+        <div class="lumia-nav">
+            <nav class="lumia-nav_links">
+                <a href="./index.html" class="lumia-nav_link" data-i18n="nav.home">Inicio</a>
+                <a href="./catalog.html" class="lumia-nav_link" data-i18n="nav.catalog">Catálogo</a>
+                <a href="./index.html#about" class="lumia-nav_link" data-i18n="nav.about">Nosotros</a>
             </nav>
-            
-            <a href="./index.html" class="header-logo">
-                <img src="./assets/logo14.webp" alt="LUMIA Flores" class="logo-img">
-            </a>
-            
-            <div class="header-nav-right">
-                <div class="language-switcher">
-                    <button class="lang-btn active" data-lang="es">ES</button>
-                    <button class="lang-btn" data-lang="en">EN</button>
-                </div>
-                <a href="./checkout.html" class="header-cart" aria-label="Carrito">
-                    <svg class="cart-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M3 3H5L5.4 5M7 13H17L21 5H5.4M7 13L5.4 5M7 13L4.7 15.3C4.3 15.7 4.6 16.5 5.1 16.5H17M17 13V17C17 18.1 17.9 19 19 19C20.1 19 21 18.1 21 17V13M9 19.5C9.8 19.5 10.5 20.2 10.5 21C10.5 21.8 9.8 22.5 9 22.5C8.2 22.5 7.5 21.8 7.5 21C7.5 20.2 8.2 19.5 9 19.5ZM20 19.5C20.8 19.5 21.5 20.2 21.5 21C21.5 21.8 20.8 22.5 20 22.5C19.2 22.5 18.5 21.8 18.5 21C18.5 20.2 19.2 19.5 20 19.5Z"/>
-                    </svg>
-                    <span class="cart-badge" id="cart-badge">0</span>
-                </a>
+            <a href="./index.html" class="lumia-nav_logo"><img src="./assets/logo14.webp" alt="LUMIA Flores" class="lumia-nav_logo-img" width="573" height="354"></a>
+            <div class="lumia-nav_right">
+                <button type="button" class="lumia-nav_lang lang-btn active" data-lang="es">ES</button>
+                <button type="button" class="lumia-nav_lang lang-btn" data-lang="en">EN</button>
+                <a href="./catalog.html" class="lumia-nav_cart" data-i18n="nav.cart">Cesta</a>
+                <button type="button" class="lumia-burger" id="burger" aria-label="Menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
             </div>
-            
-            <!-- Mobile Hamburger Button -->
-            <button class="hamburger-menu" id="hamburger-menu" aria-label="Menu">
-                <span class="hamburger-line"></span>
-                <span class="hamburger-line"></span>
-                <span class="hamburger-line"></span>
-            </button>
-        </div>
-        
-        <!-- Mobile Menu Overlay -->
-        <div class="mobile-menu-overlay" id="mobile-menu-overlay">
-            <nav class="mobile-menu-nav">
-                <a href="./index.html" class="mobile-menu-link" data-i18n="nav.home">Inicio</a>
-                <a href="./catalog.html" class="mobile-menu-link" data-i18n="nav.catalog">Catálogo</a>
-                <a href="./index.html#about" class="mobile-menu-link" data-i18n="nav.about">Nosotros</a>
+            <nav class="lumia-menu" id="menu">
+                <a href="./index.html" class="lumia-nav_link" data-i18n="nav.home">Inicio</a>
+                <a href="./catalog.html" class="lumia-nav_link" data-i18n="nav.catalog">Catálogo</a>
+                <a href="./index.html#about" class="lumia-nav_link" data-i18n="nav.about">Nosotros</a>
+                <div class="lumia-menu_langs">
+                <button type="button" class="lumia-nav_lang lang-btn active" data-lang="es">ES</button>
+                <button type="button" class="lumia-nav_lang lang-btn" data-lang="en">EN</button>
+                </div>
             </nav>
         </div>
     </header>
-
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="hero-container">
-            <div class="hero-text-block">
-                <div class="hero-text">
-                    <p class="hero-eyebrow" data-i18n="hero.eyebrow">Arte Floral por la Familia García</p>
-                    <h1 class="hero-title" data-i18n="hero.title">Flores que emocionan</h1>
-                    <p class="hero-subtitle" data-i18n="hero.subtitle">Entrega en 2 horas en toda España</p>
-                    <div class="hero-buttons">
-                        <a href="./catalog.html" class="btn btn-primary" data-i18n="hero.viewCatalog">VER CATÁLOGO</a>
-                        <a href="https://wa.me/34600000000" class="btn btn-secondary" target="_blank" data-i18n="hero.whatsapp">HABLAR POR WHATSAPP</a>
-                    </div>
-                </div>
+    <section class="lumia-hero">
+        <div class="lumia-hero_overlay"></div>
+        <div class="lumia-hero_content">
+            <p class="lumia-overline" data-i18n="hero.eyebrow">Arte Floral por la Familia García</p>
+            <h1 class="lumia-h1" data-i18n="hero.title">Flores que emocionan</h1>
+            <p class="lumia-hero_sub" data-i18n="hero.subtitle">Entrega en 2 horas en toda España</p>
+            <div class="lumia-hero_buttons">
+                <a href="./catalog.html" class="lumia-btn lumia-btn--primary" data-i18n="hero.viewCatalog">Ver catálogo</a>
+                <a href="https://wa.me/34600000000" target="_blank" rel="noopener" class="lumia-btn lumia-btn--ghost" data-i18n="hero.whatsapp">Hablar por WhatsApp</a>
             </div>
         </div>
     </section>
 
-    <!-- ===== A/B TEST: "Más vendidos" block. Hidden = version A, shown = version B. Controlled by analytics.js (flag home-bestsellers) ===== -->
-    <style>
-        .bestsellers { padding: 72px 0 24px; background: #F2E5D5; }
-        .bestsellers[hidden] { display: none !important; }
-        .bestsellers-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; margin-bottom: 32px; }
-        .bestsellers-title { font-family: 'Playfair Display', Georgia, serif; font-size: 2.25rem; font-weight: 600; color: #4A4A4A; letter-spacing: -0.5px; line-height: 1.2; margin: 0; text-wrap: balance; }
-        .bestsellers-sub { font-family: 'Lato', sans-serif; font-weight: 300; color: #6A7562; margin: 6px 0 0; }
-        .bestsellers-all { font-family: 'Lato', sans-serif; font-size: 0.9rem; color: #6A7562; text-decoration: none; border-bottom: 1px solid #6A7562; padding-bottom: 2px; white-space: nowrap; }
-        .bestsellers-all:hover, .bestsellers-all:focus-visible { color: #5F6958; border-color: #5F6958; }
-        .bestsellers-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px 24px; }
-        .bs-card { display: flex; flex-direction: column; gap: 6px; text-decoration: none; color: inherit; min-width: 0; }
-        .bs-card-media { position: relative; aspect-ratio: 4 / 5; max-width: 100%; border-radius: 10px; overflow: hidden; background: #E9D9C6; }
-        .bs-card-media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.6s ease; }
-        .bs-card:hover .bs-card-media img { transform: scale(1.06); }
-        .bs-card:focus-visible { outline: 2px solid #6A7562; outline-offset: 4px; border-radius: 10px; }
-        .bs-badge { position: absolute; top: 12px; left: 12px; background: rgba(242, 229, 213, 0.92); color: #5F6958; font-family: 'Lato', sans-serif; font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; }
-        .bs-name { font-family: 'Playfair Display', Georgia, serif; font-size: 1.2rem; font-weight: 700; color: #6A7562; margin: 12px 0 0; line-height: 1.3; }
-        .bs-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
-        .bs-price { font-family: 'Lato', sans-serif; font-size: 1.05rem; color: #4A4A4A; letter-spacing: 0.5px; font-variant-numeric: tabular-nums; }
-        .bs-cta { font-family: 'Lato', sans-serif; font-size: 0.85rem; color: #6A7562; border-bottom: 1px solid #6A7562; }
-        @media (max-width: 900px) { .bestsellers-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 16px; } }
-        @media (max-width: 767px) { .bestsellers { padding: 48px 0 8px; } .bestsellers-title { font-size: 1.75rem; } .bs-name { font-size: 1.05rem; } .bs-badge { font-size: 0.65rem; top: 8px; left: 8px; } }
-        @media (prefers-reduced-motion: reduce) { .bs-card-media img { transition: none; } }
-    </style>
-    <section class="bestsellers" id="bestsellers" aria-labelledby="bestsellers-title">
-        <div class="container">
-            <div class="bestsellers-head">
+    <!-- "Más vendidos": preferred by 7 of 8 users, shown to everyone. index.html?v=a hides it (portfolio preview) -->
+    <section class="lumia-bs" id="bestsellers" aria-labelledby="bestsellers-title">
+        <div class="lumia-bs_inner">
+            <div class="lumia-bs_head">
                 <div>
-                    <h2 class="bestsellers-title" id="bestsellers-title" data-bs-i18n="title">Más vendidos</h2>
-                    <p class="bestsellers-sub" data-bs-i18n="sub">Los ramos que más regalan nuestros clientes esta semana</p>
+                    <h2 class="lumia-h2" id="bestsellers-title" data-i18n="bs.title">Más vendidos</h2>
+                    <p class="lumia-bs_sub" data-i18n="bs.sub">Los ramos que más regalan nuestros clientes esta semana</p>
                 </div>
-                <a href="./catalog.html" class="bestsellers-all" data-event="catalog_clicked" data-source="bestsellers" data-bs-i18n="all">Ver todo el catálogo</a>
+                <a href="./catalog.html" class="lumia-bs_all" data-event="catalog_clicked" data-source="bestsellers" data-i18n="bs.all">Ver todo el catálogo</a>
             </div>
-            <div class="bestsellers-grid" id="bestsellers-grid"></div>
+            <div class="lumia-bs_grid" id="bestsellers-grid"></div>
         </div>
     </section>
-    <script>
-    (function () {
-        var BESTSELLER_IDS = [1, 4, 3, 2]; // Rosas Rojas 45 €, Romántico 48 €, Elegante 52 €, Primaveral 38 €
-        var copy = {
-            es: { title: 'Más vendidos', sub: 'Los ramos que más regalan nuestros clientes esta semana', all: 'Ver todo el catálogo', cta: 'Ver detalles', badge: 'Top' },
-            en: { title: 'Best sellers', sub: 'The bouquets our customers gift most this week', all: 'View full catalog', cta: 'View details', badge: 'Top' }
-        };
-        function lang() { try { return localStorage.getItem('lumia-lang') === 'en' ? 'en' : 'es'; } catch (e) { return 'es'; } }
-        function render() {
-            var l = lang(), t = copy[l], grid = document.getElementById('bestsellers-grid');
-            if (!grid || typeof products === 'undefined') return;
-            document.querySelectorAll('[data-bs-i18n]').forEach(function (el) { el.textContent = t[el.getAttribute('data-bs-i18n')]; });
-            grid.innerHTML = '';
-            BESTSELLER_IDS.forEach(function (id, i) {
-                var p = products.find(function (x) { return x.id === id; });
-                if (!p) return;
-                var a = document.createElement('a');
-                a.className = 'bs-card';
-                a.href = './product.html?id=' + p.id;
-                a.setAttribute('data-event', 'bestseller_clicked');
-                a.setAttribute('data-product-id', p.id);
-                a.setAttribute('data-position', i + 1);
-                a.setAttribute('data-price', p.price);
-                a.innerHTML =
-                    '<div class="bs-card-media">' + (i === 0 ? '<span class="bs-badge">' + t.badge + '</span>' : '') +
-                    '<img src="' + p.image + '" alt="' + p.name[l] + '" loading="lazy" width="900" height="1125"></div>' +
-                    '<h3 class="bs-name">' + p.name[l] + '</h3>' +
-                    '<div class="bs-row"><span class="bs-price">€' + p.price.toFixed(2) + '</span><span class="bs-cta">' + t.cta + '</span></div>';
-                grid.appendChild(a);
-            });
-        }
-        function boot() {
-            render();
-            document.querySelectorAll('.lang-btn').forEach(function (b) { b.addEventListener('click', function () { setTimeout(render, 0); }); });
-        }
-        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
-    })();
-    </script>
-    <!-- ===== end of version B change ===== -->
 
+    <section class="lumia-esencia" id="about">
+        <div class="lumia-esencia_story">
+            <img src="./assets/hero.webp" alt="Tienda LUMIA Flores en Madrid" class="lumia-esencia_img" loading="lazy" width="1536" height="1024">
+            <div class="lumia-esencia_text">
+                <h2 class="lumia-h2" data-i18n="about.title">Nuestra Esencia</h2>
+                <p class="lumia-esencia_lead" data-i18n="about.text1">Lumia Flores es el legado de la familia García.</p>
+                <p class="lumia-body" data-i18n="about.text2">Unimos 10 años de tradición artesanal en nuestras tiendas de Madrid con un servicio moderno que llega a toda España.</p>
+                <p class="lumia-body" data-i18n="about.text3">Cada ramo es una pieza de arte creada con pasión y atención al detalle.</p>
+            </div>
+        </div>
+        <h2 class="lumia-h3" data-i18n="reviews.title">Lo que dicen nuestros clientes</h2>
+        <div class="lumia-reviews">
+            <div class="lumia-review"><p class="lumia-review_quote" data-i18n="review1.text">"Las flores más hermosas que he recibido. La entrega fue rápida y el arreglo perfecto. ¡Definitivamente volveré a pedir!"</p><div class="lumia-review_author">— María González, Madrid</div></div>
+            <div class="lumia-review"><p class="lumia-review_quote" data-i18n="review2.text">"Increíble servicio. Pedí un ramo para el cumpleaños de mi madre y quedó encantada. La calidad es excepcional."</p><div class="lumia-review_author">— Carlos Ruiz, Barcelona</div></div>
+            <div class="lumia-review"><p class="lumia-review_quote" data-i18n="review3.text">"LUMIA Flores ha sido mi elección para todas las ocasiones especiales. Siempre superan mis expectativas."</p><div class="lumia-review_author">— Ana Martínez, Valencia</div></div>
+            <div class="lumia-review"><p class="lumia-review_quote" data-i18n="review4.text">"El servicio al cliente es excelente y las flores siempre frescas. Recomiendo LUMIA Flores sin dudarlo."</p><div class="lumia-review_author">— David López, Sevilla</div></div>
+        </div>
+    </section>
 
-    <!-- About Us Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <div class="about-content">
-                <div class="about-image-wrapper">
-                    <img src="./assets/hero.webp" alt="LUMIA Flores - Familia García" class="about-main-image">
+    <div class="lumia-badges">
+        <div class="lumia-badge"><span class="lumia-badge_dot"></span><span data-i18n="badge1">Flores 100% frescas</span></div>
+        <div class="lumia-badge"><span class="lumia-badge_dot"></span><span data-i18n="badge2">Entrega garantizada</span></div>
+        <div class="lumia-badge"><span class="lumia-badge_dot"></span><span data-i18n="badge3">Premio mejor floristería 2025</span></div>
+        <div class="lumia-badge"><span class="lumia-badge_dot"></span><span data-i18n="badge4">Pago 100% seguro</span></div>
+        <div class="lumia-badge"><span class="lumia-badge_dot"></span><span data-i18n="badge5">Hecho a mano en Madrid</span></div>
+    </div>
+
+    <section class="lumia-club" id="club">
+        <div class="lumia-club_inner">
+            <div class="club-phone" aria-hidden="true">
+                <p class="club-status"><span>9:41</span><span>LUMIA</span></p>
+                <p class="club-hello" data-i18n="club.hello">Hola, María</p>
+                <p class="club-name">Lumia Club</p>
+                <div class="club-card">
+                    <p data-i18n="club.points">TUS PUNTOS</p>
+                    <p class="club-points">1.240</p>
+                    <div class="club-bar"></div>
+                    <p data-i18n="club.level">Nivel Jardín · 260 pts para tu próximo ramo</p>
                 </div>
-                <div class="about-text-wrapper">
-                    <h2 class="about-title" data-i18n="about.title">Nuestra Esencia</h2>
-                    <div class="about-text-content">
-                        <p data-i18n="about.text1">Lumia Flores es el legado de la familia García.</p>
-                        <p data-i18n="about.text2">Unimos 10 años de tradición artesanal en nuestras tiendas de Madrid con un servicio moderno que llega a toda España.</p>
-                        <p data-i18n="about.text3">Cada ramo es una pieza de arte creada con pasión y atención al detalle.</p>
-                    </div>
-                </div>
+                <p class="club-label" data-i18n="club.rewards">RECOMPENSAS</p>
+                <div class="club-reward"><img src="./assets/product31.webp" alt="" loading="lazy"><div><span data-i18n="club.r1">Ramo de Rosas Burdeos</span><small>−10% · 500 pts</small></div></div>
+                <div class="club-reward"><img src="./assets/product3.webp" alt="" loading="lazy"><div><span data-i18n="club.r2">Ramo Primaveral</span><small data-i18n="club.r2s">Envío gratis · 300 pts</small></div></div>
+                <p class="club-cta" data-i18n="club.cta">CANJEAR PUNTOS</p>
+            </div>
+            <div class="lumia-club_text">
+                <h2 class="lumia-h2" data-i18n="club.title">Únete a Lumia Club</h2>
+                <p class="lumia-body" data-i18n="club.text">Descarga nuestra app y accede a colecciones exclusivas, gestiona tus fechas especiales con recordatorios personalizados y disfruta de ventajas solo para miembros.</p>
+                <div class="lumia-club_stores"><span class="lumia-store-btn">App Store</span><span class="lumia-store-btn">Google Play</span></div>
             </div>
         </div>
     </section>
 
-    <!-- Reviews Section -->
-    <section class="reviews">
-        <div class="container">
-            <h2 class="section-title" data-i18n="reviews.title">Lo que dicen nuestros clientes</h2>
-            <div class="reviews-grid">
-                <div class="reviews-slider">
-                    <div class="review-card">
-                        <p class="review-text" data-i18n="review1.text">"Las flores más hermosas que he recibido. La entrega fue rápida y el arreglo perfecto. ¡Definitivamente volveré a pedir!"</p>
-                        <p class="review-author">— María González, Madrid</p>
-                    </div>
-                    <div class="review-card">
-                        <p class="review-text" data-i18n="review2.text">"Increíble servicio. Pedí un ramo para el cumpleaños de mi madre y quedó encantada. La calidad es excepcional."</p>
-                        <p class="review-author">— Carlos Ruiz, Barcelona</p>
-                    </div>
-                    <div class="review-card">
-                        <p class="review-text" data-i18n="review3.text">"LUMIA Flores ha sido mi elección para todas las ocasiones especiales. Siempre superan mis expectativas."</p>
-                        <p class="review-author">— Ana Martínez, Valencia</p>
-                    </div>
-                    <div class="review-card">
-                        <p class="review-text" data-i18n="review4.text">"El servicio al cliente es excelente y las flores siempre frescas. Recomiendo LUMIA Flores sin dudarlo."</p>
-                        <p class="review-author">— David López, Sevilla</p>
-                    </div>
+    <footer class="lumia-footer" id="contact">
+        <div class="lumia-features">
+                <div class="lumia-feature">
+                    <span class="lumia-feature_dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path><path d="M12 15v2"></path></svg></span>
+                    <div class="lumia-feature_title" data-i18n="feature1.title">Pago seguro</div>
+                    <div class="lumia-feature_text" data-i18n="feature1.text">Múltiples métodos de pago seguros y protegidos</div>
                 </div>
+                <div class="lumia-feature">
+                    <span class="lumia-feature_dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"></circle><path d="M12 8v4l2.5 2"></path></svg></span>
+                    <div class="lumia-feature_title" data-i18n="feature2.title">Entrega en 2 horas</div>
+                    <div class="lumia-feature_text" data-i18n="feature2.text">Entrega rápida en toda España</div>
+                </div>
+                <div class="lumia-feature">
+                    <span class="lumia-feature_dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-8"></path><path d="M12 13c-3 0-5-2-5-6 2 0 3.5 1 5 3 1.5-2 3-3 5-3 0 4-2 6-5 6z"></path><path d="M12 18c-2 0-3.5-1-4-3"></path><path d="M12 19c2 0 3.5-1 4-3"></path></svg></span>
+                    <div class="lumia-feature_title" data-i18n="feature3.title">Flores frescas diarias</div>
+                    <div class="lumia-feature_text" data-i18n="feature3.text">Seleccionamos las mejores flores cada día</div>
+                </div>
+        </div>
+        <div class="lumia-newsletter">
+            <div class="lumia-newsletter_title" data-i18n="news.title">Suscríbete y recibe novedades y ofertas exclusivas</div>
+            <form class="lumia-newsletter_form" id="newsletter">
+                <input type="email" class="lumia-newsletter_input" placeholder="tu@email.com" data-i18n-placeholder="news.placeholder" aria-label="Email" required>
+                <button type="submit" class="lumia-newsletter_btn" data-i18n="news.button">Suscribirse</button>
+            </form>
+        </div>
+        <div class="lumia-footer_cols">
+            <div class="lumia-footer_col">
+                <div class="lumia-footer_brand">LUMIA Flores</div>
+                <div class="lumia-footer_text" data-i18n="footer.location">Madrid, España</div>
+            </div>
+            <div class="lumia-footer_col">
+                <div class="lumia-footer_label" data-i18n="footer.navigation">Navegación</div>
+                <a href="./index.html" class="lumia-footer_link" data-i18n="nav.home">Inicio</a>
+                <a href="./catalog.html" class="lumia-footer_link" data-i18n="nav.catalog">Catálogo</a>
+                <a href="./index.html#about" class="lumia-footer_link" data-i18n="nav.about">Nosotros</a>
+            </div>
+            <div class="lumia-footer_col">
+                <div class="lumia-footer_label" data-i18n="footer.follow">Síguenos</div>
+                <a href="https://www.instagram.com/lumia.flores" target="_blank" rel="noopener" class="lumia-footer_link">@lumia.flores</a>
+                <a href="https://wa.me/34600000000" target="_blank" rel="noopener" class="lumia-footer_link" data-i18n="footer.write">Escríbenos</a>
+            </div>
+            <div class="lumia-footer_col">
+                <div class="lumia-footer_label" data-i18n="footer.contact">Contacto</div>
+                <a href="https://wa.me/34600000000" target="_blank" rel="noopener" class="lumia-footer_link">+34 600 000 000</a>
+                <a href="mailto:info@lumiaflores.com" class="lumia-footer_link">info@lumiaflores.com</a>
             </div>
         </div>
-    </section>
-
-    <!-- Delivery & Payment Section -->
-    <section class="delivery-payment">
-        <div class="container">
-            <div class="features-grid">
-                <div class="feature-card">
-                    <span class="feature-icon-wrap"><svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path><path d="M12 15v2"></path></svg></span>
-                    <h3 class="feature-title" data-i18n="feature1.title">Pago seguro</h3>
-                    <p class="feature-text" data-i18n="feature1.text">Múltiples métodos de pago seguros y protegidos</p>
-                </div>
-                <div class="feature-card">
-                    <span class="feature-icon-wrap"><svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"></circle><path d="M12 8v4l2.5 2"></path></svg></span>
-                    <h3 class="feature-title" data-i18n="feature2.title">Entrega en 2 horas</h3>
-                    <p class="feature-text" data-i18n="feature2.text">Entrega rápida en toda España</p>
-                </div>
-                <div class="feature-card">
-                    <span class="feature-icon-wrap"><svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-8"></path><path d="M12 13c-3 0-5-2-5-6 2 0 3.5 1 5 3 1.5-2 3-3 5-3 0 4-2 6-5 6z"></path><path d="M12 18c-2 0-3.5-1-4-3"></path><path d="M12 19c2 0 3.5-1 4-3"></path></svg></span>
-                    <h3 class="feature-title" data-i18n="feature3.title">Flores frescas diarias</h3>
-                    <p class="feature-text" data-i18n="feature3.text">Seleccionamos las mejores flores cada día</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer id="contact" class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-brand">
-                    <h3 class="footer-title">LUMIA Flores</h3>
-                    <p class="footer-location" data-i18n="footer.location">Madrid, España</p>
-                </div>
-                <div class="footer-links">
-                    <h4 class="footer-heading" data-i18n="footer.navigation">Navegación</h4>
-                    <a href="./index.html" class="footer-link" data-i18n="nav.home">Inicio</a>
-                    <a href="./catalog.html" class="footer-link" data-i18n="nav.catalog">Catálogo</a>
-                    <a href="#about" class="footer-link" data-i18n="nav.about">Nosotros</a>
-                </div>
-                <div class="footer-social">
-                    <h4 class="footer-heading" data-i18n="footer.follow">Síguenos</h4>
-                    <a href="https://www.instagram.com/lumia.flores" target="_blank" class="social-link">@lumia.flores</a>
-                    <a href="https://wa.me/34600000000" target="_blank" class="social-link">Escríbenos</a>
-                </div>
-                <div class="footer-contact">
-                    <h4 class="footer-heading">Contacto</h4>
-                    <a href="https://wa.me/34600000000" target="_blank" class="footer-link">+34 600 000 000</a>
-                    <a href="mailto:info@lumiaflores.com" class="footer-link">info@lumiaflores.com</a>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p class="copyright" data-i18n="footer.copyright">© <span id="copyright-year"></span> LUMIA Flores. Todos los derechos reservados.</p>
-            </div>
+        <div class="lumia-footer_copy">
+            <div data-i18n="footer.copyright">© LUMIA Flores. Todos los derechos reservados.</div>
+            <a href="https://tanyaaisen07-uiux.github.io/aisen-studio/en/work/lumia/" class="portfolio-link" data-i18n="footer.case">Proyecto de Aisen Studio · Ver el caso</a>
         </div>
     </footer>
-
-    <!-- WhatsApp Floating Button -->
-    <a href="https://wa.me/34600000000" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+    <a href="https://wa.me/34600000000" class="lumia-wa" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
             <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
-        </svg>
-    </a>
-
-    <a href="https://tania-aisen.framer.website/cases/lumia" class="portfolio-back" aria-label="Back to portfolio"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span>Portfolio</span></a>
+        </svg></a>
 
     <script src="./script.js"></script>
-    <script>
-    /* Scroll reveal: feature cards and bestseller cards fade up one by one */
-    window.addEventListener('load', function () {
-        if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-        var groups = [document.querySelectorAll('.features-grid .feature-card'), document.querySelectorAll('#bestsellers-grid .bs-card')];
-        var io = new IntersectionObserver(function (entries) {
-            entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); } });
-        }, { rootMargin: '0px 0px -15% 0px' });
-        groups.forEach(function (list) {
-            Array.prototype.forEach.call(list, function (el, i) {
-                el.classList.add('reveal'); el.style.transitionDelay = (i * 0.1) + 's'; io.observe(el);
-            });
-        });
-    });
-    </script>
 </body>
 </html>
-
