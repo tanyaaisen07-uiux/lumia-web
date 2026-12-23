@@ -14,9 +14,9 @@ html, body {
     margin: 0;
     padding: 0;
     overflow-x: hidden;
-    background-color: #F2E5D5;
-    color: #4A4A4A;
-    font-family: 'Lato', sans-serif;
+    background-color: #FDFAF4;
+    color: #3C4629;
+    font-family: Jost, sans-serif;
     box-sizing: border-box;
 }
 
@@ -35,20 +35,20 @@ body {
 
 /* CSS Variables */
 :root {
-    --color-primary: #6A7562;
-    --color-primary-light: #7A8770;
-    --color-primary-dark: #5F6958;
-    --color-secondary: #DAB79F;
-    --color-accent: #DAB79F;
-    --color-text: #4A4A4A;
-    --color-text-light: #6B6B6B;
-    --color-bg: #F2E5D5;
+    --color-primary: #3C4629;
+    --color-primary-light: #3C4629;
+    --color-primary-dark: #2E3620;
+    --color-secondary: #B0B796;
+    --color-accent: #B0B796;
+    --color-text: #3C4629;
+    --color-text-light: #6F6B5F;
+    --color-bg: #FDFAF4;
     --color-white: #FFFFFF;
-    --color-header-bg: #F2E5D5;
-    --color-border: #DAB79F;
+    --color-header-bg: #FDFAF4;
+    --color-border: #B0B796;
     
-    --font-heading: 'Playfair Display', serif;
-    --font-body: 'Lato', sans-serif;
+    --font-heading: Cormorant, serif;
+    --font-body: Jost, sans-serif;
     
     --spacing-xs: 0.5rem;
     --spacing-sm: 1rem;
@@ -115,8 +115,8 @@ button {
 /* Tier 1: Top Bar */
 .header-top-bar {
     height: 30px;
-    background: #6A7562;
-    color: #F2E5D5;
+    background: #3C4629;
+    color: #FDFAF4;
     font-size: 12px;
     display: flex;
     align-items: center;
@@ -136,7 +136,7 @@ button {
 /* Tier 2: Main Navigation */
 .header-main-nav {
     height: 80px;
-    background: #F2E5D5;
+    background: #FDFAF4;
     display: grid;
     grid-template-columns: 1fr auto 1fr;
     align-items: center;
@@ -208,7 +208,7 @@ button {
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #6A7562;
+    color: #3C4629;
     transition: opacity 0.3s ease;
 }
 
@@ -225,11 +225,11 @@ button {
 }
 
 .nav-link {
-    font-family: 'Lato', sans-serif;
+    font-family: Jost, sans-serif;
     font-size: 0.8rem;
     letter-spacing: 1px;
     text-transform: uppercase;
-    color: #6A7562;
+    color: #3C4629;
     text-decoration: none;
     transition: var(--transition);
 }
@@ -261,7 +261,7 @@ button {
 }
 
 .nav-separator {
-    color: #6A7562;
+    color: #3C4629;
     font-size: 14px;
 }
 
@@ -275,21 +275,21 @@ button {
 .cart-icon {
     width: 24px;
     height: 24px;
-    stroke: #6A7562;
+    stroke: #3C4629;
     fill: none;
     stroke-width: 1.5;
     transition: var(--transition);
 }
 
 .header-cart:hover .cart-icon {
-    stroke: #5F6958;
+    stroke: #2E3620;
 }
 
 .cart-badge {
     position: absolute;
     top: -4px;
     right: -4px;
-    background: #6A7562;
+    background: #3C4629;
     color: #FFFFFF;
     border-radius: 50%;
     width: 18px;
@@ -312,31 +312,27 @@ button {
 .language-switcher {
     display: flex;
     gap: 4px;
-    border: 1px solid #DAB79F;
+    border: 1px solid #B0B796;
     border-radius: 8px;
     padding: 2px;
-    background: #F2E5D5;
+    background: #FDFAF4;
 }
 
 .lang-btn {
     padding: 4px 12px;
     font-size: 14px;
     font-weight: 500;
-    color: #6A7562;
+    color: #3C4629;
     border-radius: 6px;
     transition: var(--transition);
     cursor: pointer;
-    font-family: 'Lato', sans-serif;
+    font-family: Jost, sans-serif;
 }
 
 .lang-btn:hover {
     background: rgba(106, 117, 98, 0.1);
 }
 
-.lang-btn.active {
-    background: #6A7562;
-    color: #F2E5D5;
-}
 
 /* Hamburger Menu Button */
 .hamburger-menu {
@@ -358,7 +354,7 @@ button {
 .hamburger-line {
     width: 20px; /* Elegant 20px wide */
     height: 1.5px; /* 1.5px thick for elegance */
-    background-color: #6A7562;
+    background-color: #3C4629;
     border-radius: 1px;
     transition: all 0.4s ease-in-out;
     transform-origin: center;
@@ -384,7 +380,7 @@ button {
     left: 0;
     width: 100%;
     height: 100vh;
-    background: #F2E5D5;
+    background: #FDFAF4;
     z-index: 10000;
     display: flex;
     align-items: center;
@@ -410,9 +406,9 @@ button {
 }
 
 .mobile-menu-link {
-    font-family: 'Playfair Display', serif;
+    font-family: Cormorant, serif;
     font-size: 1.5rem;
-    color: #6A7562;
+    color: #3C4629;
     text-decoration: none;
     transition: opacity 0.3s ease;
     text-align: center;
@@ -430,7 +426,7 @@ body.menu-open {
 /* Mobile-First: Global Side Padding & Typography */
 @media (max-width: 767px) {
     body {
-        padding: 80px 25px 0 25px !important; /* Add 80px top padding for fixed header */
+        padding: 0;
         box-sizing: border-box;
     }
     
@@ -521,7 +517,7 @@ body.menu-open {
         left: 0 !important;
         width: 100vw !important; /* Exactly 100vw */
         z-index: 1000 !important;
-        background: #F2E5D5 !important; /* Solid beige background */
+        background: #FDFAF4 !important; /* Solid beige background */
         margin: 0 !important;
         padding: 0 !important;
         padding-top: env(safe-area-inset-top) !important; /* Safe area for iOS/Android notch */
@@ -534,7 +530,7 @@ body.menu-open {
         margin: 0 !important;
         padding: 0 !important;
         width: 100% !important;
-        background: #6A7562; /* Keep top bar green */
+        background: #3C4629; /* Keep top bar green */
         box-sizing: border-box !important;
     }
     
@@ -546,7 +542,7 @@ body.menu-open {
         height: 70px; /* Fixed height 70px */
         align-items: center;
         position: relative;
-        background: #F2E5D5 !important; /* Solid beige background */
+        background: #FDFAF4 !important; /* Solid beige background */
         box-sizing: border-box !important;
     }
     
@@ -556,7 +552,7 @@ body.menu-open {
     
     /* Ensure burger icon is visible on solid background */
     .hamburger-line {
-        background-color: #6A7562 !important; /* Olive green on beige */
+        background-color: #3C4629 !important; /* Olive green on beige */
     }
     
     /* Hide desktop navigation */
@@ -713,7 +709,7 @@ body.menu-open {
     background-repeat: no-repeat;
     background-position: center 10%; /* Ensure florist's head has space and is not cut off */
     position: relative;
-    background-color: #F2E5D5; /* Fallback beige */
+    background-color: #FDFAF4; /* Fallback beige */
 }
 
 .hero-container {
@@ -735,34 +731,34 @@ body.menu-open {
 /* .hero-text - No styles needed, text sits directly on image */
 
 .hero-eyebrow {
-    font-family: 'Lato', sans-serif;
+    font-family: Jost, sans-serif;
     font-size: 12px;
     font-weight: 400;
     letter-spacing: 0.25em;
     text-transform: uppercase;
-    color: #F2E5D5; /* Brand Beige */
+    color: #FDFAF4; /* Brand Beige */
     text-shadow: 0px 1px 3px rgba(0, 0, 0, 0.2); /* Subtle shadow for readability */
     margin-bottom: 12px;
 }
 
 .hero-title {
-    font-family: 'Playfair Display', serif;
+    font-family: Cormorant, serif;
     font-size: 4.5rem;
     font-weight: 700;
     line-height: 1.2;
     letter-spacing: -0.02em; /* "Pressed" professional feel */
     margin-bottom: 20px;
-    color: #6A7562; /* Olive Green - stands out against beige elements */
+    color: #3C4629; /* Olive Green - stands out against beige elements */
 }
 
 .hero-subtitle {
-    font-family: 'Lato', sans-serif;
+    font-family: Jost, sans-serif;
     font-size: 14px;
     font-weight: 300;
     text-transform: uppercase;
     letter-spacing: 0.2em; /* Airy feel */
     margin-bottom: 0;
-    color: #F2E5D5; /* Brand Beige */
+    color: #FDFAF4; /* Brand Beige */
     text-shadow: 0px 1px 3px rgba(0, 0, 0, 0.2); /* Subtle shadow for readability */
 }
 
@@ -846,7 +842,7 @@ body.menu-open {
         margin-bottom: 20px;
         text-align: center;
         text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3) !important; /* Text shadow for readability */
-        color: #F2E5D5 !important; /* Ensure beige text color */
+        color: #FDFAF4 !important; /* Ensure beige text color */
     }
     
     .hero-subtitle {
@@ -877,7 +873,7 @@ body.menu-open {
     
     /* Primary Button: VER CATÁLOGO */
     .hero-buttons .btn-primary {
-        background: #6A7562 !important; /* Solid olive green */
+        background: #3C4629 !important; /* Solid olive green */
         color: #FFFFFF !important; /* White text */
         letter-spacing: 2px !important;
         box-shadow: 0 4px 10px rgba(106, 117, 98, 0.2) !important; /* Subtle shadow */
@@ -885,23 +881,23 @@ body.menu-open {
     }
     
     .hero-buttons .btn-primary:hover {
-        background: #5F6958 !important;
+        background: #2E3620 !important;
         box-shadow: 0 6px 15px rgba(106, 117, 98, 0.3) !important;
     }
     
     /* Secondary Button: HABLAR POR WHATSAPP - Softer feel */
     .hero-buttons .btn-secondary {
-        background: #F2E5D5 !important; /* Light-beige background */
-        color: #6A7562 !important; /* Olive text */
-        border: 1px solid #6A7562 !important;
+        background: #FDFAF4 !important; /* Light-beige background */
+        color: #3C4629 !important; /* Olive text */
+        border: 1px solid #3C4629 !important;
         opacity: 0.95; /* Softer appearance */
         box-shadow: 0 2px 5px rgba(106, 117, 98, 0.1) !important; /* Very subtle shadow */
     }
     
     .hero-buttons .btn-secondary:hover {
         background: #E8D9C5 !important; /* Slightly darker beige on hover */
-        border-color: #6A7562 !important;
-        color: #6A7562 !important;
+        border-color: #3C4629 !important;
+        color: #3C4629 !important;
         opacity: 1;
     }
 }
@@ -911,15 +907,15 @@ body.menu-open {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    font-family: 'Lato', sans-serif;
+    font-family: Jost, sans-serif;
     transition: var(--transition);
     cursor: pointer;
     text-decoration: none;
 }
 
 .btn-primary {
-    background: #6A7562;
-    color: #F2E5D5;
+    background: #3C4629;
+    color: #FDFAF4;
     border: none;
     border-radius: 6px;
     padding: 12px 24px;
@@ -936,14 +932,14 @@ body.menu-open {
 }
 
 .btn-primary:hover {
-    background: #5F6958;
+    background: #2E3620;
     transform: translateY(-1px);
 }
 
 .btn-secondary {
     background: transparent;
-    color: #6A7562;
-    border: 1px solid #6A7562;
+    color: #3C4629;
+    border: 1px solid #3C4629;
     border-radius: 6px;
     padding: 12px 24px;
     font-size: 13px;
@@ -958,8 +954,8 @@ body.menu-open {
 
 .btn-secondary:hover {
     background: rgba(106, 117, 98, 0.05);
-    border-color: #5F6958;
-    color: #5F6958;
+    border-color: #2E3620;
+    color: #2E3620;
 }
 
 .btn-block {
@@ -973,7 +969,7 @@ body.menu-open {
     font-weight: 600;
     text-align: center;
     margin-bottom: 60px;
-    color: #4A4A4A;
+    color: #3C4629;
     letter-spacing: -0.5px;
     line-height: 1.2;
 }
@@ -1007,7 +1003,7 @@ body.menu-open {
 
 .about {
     padding: 80px 0; /* Reduced from 120px for more cohesive layout */
-    background: #F2E5D5;
+    background: #FDFAF4;
 }
 
 .about-content {
@@ -1041,19 +1037,19 @@ body.menu-open {
 }
 
 .about-title {
-    font-family: 'Playfair Display', serif;
+    font-family: Cormorant, serif;
     font-size: 2.5rem;
     font-weight: 600;
-    color: #6A7562;
+    color: #3C4629;
     margin-bottom: 30px;
     line-height: 1.2;
 }
 
 .about-text-content {
-    font-family: 'Lato', sans-serif;
+    font-family: Jost, sans-serif;
     font-size: 1.125rem;
     line-height: 1.6;
-    color: #4A4A4A;
+    color: #3C4629;
     max-width: 480px;
 }
 
@@ -1084,7 +1080,7 @@ body.menu-open {
 .reviews {
     padding: 60px 0;
     margin-bottom: 60px; /* 60px gap between Reviews and Benefits sections */
-    background: #F2E5D5;
+    background: #FDFAF4;
 }
 
 .reviews .section-title {
@@ -1183,7 +1179,7 @@ body.menu-open {
 }
 
 .review-text {
-    font-family: 'Lato', sans-serif;
+    font-family: Jost, sans-serif;
     font-weight: 300;
     font-style: italic;
     line-height: 1.6; /* Better readability */
@@ -1192,7 +1188,7 @@ body.menu-open {
 }
 
 .review-author {
-    font-family: 'Playfair Display', serif;
+    font-family: Cormorant, serif;
     font-weight: 400;
     color: var(--color-primary);
     font-size: 0.9rem;
@@ -1201,7 +1197,7 @@ body.menu-open {
 /* Delivery & Payment Section */
 .delivery-payment {
     padding: 80px 0; /* Reduced from 120px for more cohesive layout */
-    background: #F2E5D5;
+    background: #FDFAF4;
 }
 
 .features-grid {
@@ -1336,29 +1332,29 @@ body.menu-open {
     height: 40px;
     margin: 0 auto 40px; /* 40px margin between icon and title */
     display: block;
-    color: #6A7562; /* Olive Green - used by currentColor in SVG */
+    color: #3C4629; /* Olive Green - used by currentColor in SVG */
     fill: none;
 }
 
 .feature-title {
-    font-family: 'Playfair Display', serif;
+    font-family: Cormorant, serif;
     font-size: 1.5rem;
     font-weight: 600;
     margin-bottom: var(--spacing-sm);
-    color: #4A4A4A;
+    color: #3C4629;
 }
 
 .feature-text {
-    font-family: 'Lato', sans-serif;
+    font-family: Jost, sans-serif;
     font-weight: 300;
-    color: #6A7562;
+    color: #3C4629;
     line-height: 1.6;
 }
 
 /* Catalog Section - Premium Masonry Layout */
 .catalog {
     padding: 0;
-    background: #F2E5D5; /* Beige background */
+    background: #FDFAF4; /* Beige background */
 }
 
 .catalog-container {
@@ -1369,8 +1365,8 @@ body.menu-open {
 
 .catalog-title {
     text-align: center;
-    font-family: 'Playfair Display', serif;
-    color: #6A7562;
+    font-family: Cormorant, serif;
+    color: #3C4629;
     font-size: 3rem;
     font-weight: 700;
     letter-spacing: -0.02em;
@@ -1379,8 +1375,8 @@ body.menu-open {
 
 .catalog-subtitle {
     text-align: center;
-    color: #6A7562;
-    font-family: 'Lato', sans-serif;
+    color: #3C4629;
+    font-family: Jost, sans-serif;
     font-weight: 300;
     margin-bottom: 50px;
 }
@@ -1443,10 +1439,10 @@ body.menu-open {
 }
 
 .product-card-name {
-    font-family: 'Playfair Display', serif;
+    font-family: Cormorant, serif;
     font-size: 1.5rem;
     font-weight: 700;
-    color: #6A7562;
+    color: #3C4629;
     margin-top: 20px;
     margin-bottom: 8px;
 }
@@ -1467,10 +1463,10 @@ body.menu-open {
 }
 
 .product-card-price {
-    font-family: 'Lato', sans-serif;
+    font-family: Jost, sans-serif;
     font-size: 1.1rem;
     font-weight: 300;
-    color: #6A7562;
+    color: #3C4629;
     letter-spacing: 1px;
 }
 
@@ -1502,9 +1498,9 @@ body.menu-open {
         padding: 8px 0;
         font-size: 0.85rem;
         background: transparent;
-        color: #6A7562;
+        color: #3C4629;
         border: none;
-        border-bottom: 1px solid #6A7562;
+        border-bottom: 1px solid #3C4629;
         border-radius: 6px;
         text-decoration: none;
         text-align: left;
@@ -1514,7 +1510,7 @@ body.menu-open {
     
     .product-card-btn:hover {
         opacity: 0.7;
-        border-bottom-color: #5F6958;
+        border-bottom-color: #2E3620;
     }
     
     .catalog-title {
@@ -1527,28 +1523,28 @@ body.menu-open {
     padding: 0;
     font-size: 0.9rem;
     background: transparent;
-    color: #6A7562;
+    color: #3C4629;
     border: none;
-    border-bottom: 1px solid #6A7562;
+    border-bottom: 1px solid #3C4629;
     border-radius: 6px;
     transition: var(--transition);
     cursor: pointer;
     text-decoration: none;
     font-weight: 400;
-    font-family: 'Lato', sans-serif;
+    font-family: Jost, sans-serif;
     text-transform: none;
     letter-spacing: 0;
 }
 
 .product-card-btn:hover {
-    color: #5F6958;
-    border-bottom-color: #5F6958;
+    color: #2E3620;
+    border-bottom-color: #2E3620;
 }
 
 /* Product Page - Quiet Luxury Redesign */
 .product {
     padding: 80px 0;
-    background: #F2E5D5; /* Beige background */
+    background: #FDFAF4; /* Beige background */
 }
 
 .product-content {
@@ -1570,7 +1566,7 @@ body.menu-open {
 .product-image-wrapper {
     border-radius: 8px; /* Subtle border-radius */
     overflow: hidden; /* Ensures image stays within borders when zoomed */
-    background: #F2E5D5;
+    background: #FDFAF4;
     box-shadow: none; /* Remove heavy shadows */
     cursor: zoom-in; /* Indicates zoom capability */
 }
@@ -1603,20 +1599,20 @@ body.menu-open {
 }
 
 .product-title {
-    font-family: 'Playfair Display', serif;
+    font-family: Cormorant, serif;
     font-size: 2.8rem;
     font-weight: 700;
-    color: #6A7562; /* Olive Green */
+    color: #3C4629; /* Olive Green */
     margin-bottom: 20px;
     line-height: 1.2;
 }
 
 .product-description {
-    font-family: 'Lato', sans-serif;
+    font-family: Jost, sans-serif;
     font-weight: 300;
     font-size: 1rem;
     line-height: 1.7;
-    color: #6A7562; /* Olive Green */
+    color: #3C4629; /* Olive Green */
     margin-bottom: 30px;
 }
 
@@ -1625,10 +1621,10 @@ body.menu-open {
 }
 
 .price-amount {
-    font-family: 'Playfair Display', serif;
+    font-family: Cormorant, serif;
     font-size: 1.8rem;
     font-weight: 400;
-    color: #6A7562; /* Olive Green */
+    color: #3C4629; /* Olive Green */
 }
 
 .product-info-blocks {
@@ -1647,16 +1643,16 @@ body.menu-open {
     display: flex;
     align-items: center;
     gap: 12px;
-    font-family: 'Lato', sans-serif;
+    font-family: Jost, sans-serif;
     font-size: 0.9rem;
     font-weight: 300;
-    color: #6A7562; /* Olive Green */
+    color: #3C4629; /* Olive Green */
 }
 
 .info-icon {
     width: 18px;
     height: 18px;
-    color: #6A7562; /* Thin olive icons */
+    color: #3C4629; /* Thin olive icons */
     stroke-width: 1.5;
     flex-shrink: 0;
 }
@@ -1669,13 +1665,13 @@ body.menu-open {
 }
 
 .product-actions .btn-primary {
-    background: #6A7562; /* Olive Green */
+    background: #3C4629; /* Olive Green */
     color: #FFFFFF; /* White text */
     padding: 18px 0;
     width: 100%;
     text-transform: uppercase;
     letter-spacing: 1px;
-    font-family: 'Lato', sans-serif;
+    font-family: Jost, sans-serif;
     font-weight: 400;
     font-size: 0.9rem;
     border: none;
@@ -1691,14 +1687,14 @@ body.menu-open {
 
 .product-actions .btn-secondary {
     background: transparent;
-    border: 1px solid #6A7562;
-    color: #6A7562;
+    border: 1px solid #3C4629;
+    color: #3C4629;
     padding: 18px 0;
     width: 100%;
     margin-top: 15px;
     text-transform: uppercase;
     letter-spacing: 1px;
-    font-family: 'Lato', sans-serif;
+    font-family: Jost, sans-serif;
     font-weight: 400;
     font-size: 0.9rem;
     border-radius: 6px;
@@ -1717,11 +1713,11 @@ body.menu-open {
 }
 
 .product-guarantee p {
-    font-family: 'Lato', sans-serif;
+    font-family: Jost, sans-serif;
     font-size: 0.8rem;
     font-style: italic;
     font-weight: 300;
-    color: #6A7562;
+    color: #3C4629;
     opacity: 0.8;
     line-height: 1.6;
     margin: 0;
@@ -1818,7 +1814,7 @@ body.menu-open {
 
 /* Checkout Progress Bar */
 .checkout-progress {
-    background: #F2E5D5;
+    background: #FDFAF4;
     padding: 12px 0;
     border-bottom: 1px solid rgba(106, 117, 98, 0.1);
     position: sticky;
@@ -1834,9 +1830,9 @@ body.menu-open {
     max-width: 1200px;
     margin: 0 auto;
     padding: 0 25px;
-    font-family: 'Lato', sans-serif;
+    font-family: Jost, sans-serif;
     font-size: 0.7rem;
-    color: #6A7562;
+    color: #3C4629;
     letter-spacing: 0.5px;
 }
 
@@ -1899,7 +1895,7 @@ body.menu-open {
 }
 
 .checkout-form-wrapper {
-    background: #F2E5D5;
+    background: #FDFAF4;
     padding: var(--spacing-xl);
     border-radius: var(--border-radius-lg);
     box-shadow: var(--shadow-md);
@@ -1981,8 +1977,8 @@ body.menu-open {
 
 .form-group input:focus {
     outline: none;
-    border-color: #6A7562; /* Olive green on focus */
-    background: #F2E5D5;
+    border-color: #3C4629; /* Olive green on focus */
+    background: #FDFAF4;
     box-shadow: 0 0 0 3px rgba(106, 117, 98, 0.1); /* Subtle focus ring */
 }
 
@@ -2009,11 +2005,11 @@ body.menu-open {
 }
 
 .trust-text {
-    font-family: 'Lato', sans-serif;
+    font-family: Jost, sans-serif;
     font-size: 0.7rem;
     text-transform: uppercase;
     letter-spacing: 1px;
-    color: #6A7562;
+    color: #3C4629;
     margin: 0 0 10px 0; /* 10px above icons */
     text-align: center;
 }
@@ -2053,7 +2049,7 @@ body.menu-open {
 }
 
 .checkout-summary {
-    background: #F2E5D5;
+    background: #FDFAF4;
     padding: var(--spacing-xl);
     border-radius: var(--border-radius-lg);
     box-shadow: var(--shadow-md);
@@ -2108,7 +2104,7 @@ body.menu-open {
     .summary-total {
         font-size: 1.3rem !important;
         font-weight: 700 !important; /* Bold */
-        color: #6A7562 !important; /* Olive green for emphasis */
+        color: #3C4629 !important; /* Olive green for emphasis */
         padding-top: 15px;
         margin-top: 15px;
     }
@@ -2165,8 +2161,8 @@ body.menu-open {
 
 /* Footer */
 .footer {
-    background: #F2E5D5; /* Brand Beige */
-    color: #6A7562; /* Olive Green text on beige background */
+    background: #FDFAF4; /* Brand Beige */
+    color: #3C4629; /* Olive Green text on beige background */
     padding: 80px 10% 40px 10%; /* Quiet Luxury spacing */
     margin-top: 0; /* Removed top margin for seamless connection with Benefits section */
 }
@@ -2288,7 +2284,7 @@ body.menu-open {
         right: 0;
         font-size: 1rem;
         transition: transform 0.3s ease;
-        color: #6A7562;
+        color: #3C4629;
     }
     
     .footer-heading.active::after {
@@ -2342,26 +2338,26 @@ body.menu-open {
     font-family: var(--font-heading);
     font-size: 1.75rem;
     font-weight: 600;
-    color: #6A7562; /* Olive Green on beige background */
+    color: #3C4629; /* Olive Green on beige background */
     margin-bottom: 12px;
 }
 
 .footer-location {
-    color: #6A7562; /* Olive Green on beige background */
+    color: #3C4629; /* Olive Green on beige background */
     font-size: 0.9rem;
     font-weight: 300;
-    font-family: 'Lato', sans-serif;
+    font-family: Jost, sans-serif;
     opacity: 0.9;
 }
 
 .footer-heading {
-    font-family: 'Playfair Display', serif;
+    font-family: Cormorant, serif;
     font-size: 0.9rem;
     font-weight: 400;
     text-transform: lowercase;
     font-variant: small-caps;
     letter-spacing: 0.1em;
-    color: #6A7562; /* Olive Green on beige background */
+    color: #3C4629; /* Olive Green on beige background */
     margin-bottom: 25px;
 }
 
@@ -2378,11 +2374,11 @@ body.menu-open {
 }
 
 .footer-link {
-    font-family: 'Lato', sans-serif;
+    font-family: Jost, sans-serif;
     font-size: 0.9rem;
     font-weight: 300;
     line-height: 2;
-    color: #6A7562; /* Olive Green on beige background */
+    color: #3C4629; /* Olive Green on beige background */
     text-decoration: none;
     transition: var(--transition);
 }
@@ -2400,11 +2396,11 @@ body.menu-open {
 }
 
 .social-link {
-    font-family: 'Lato', sans-serif;
+    font-family: Jost, sans-serif;
     font-size: 0.9rem;
     font-weight: 300;
     line-height: 2;
-    color: #6A7562; /* Olive Green on beige background */
+    color: #3C4629; /* Olive Green on beige background */
     text-decoration: none;
     transition: var(--transition);
 }
@@ -2422,9 +2418,9 @@ body.menu-open {
 }
 
 .copyright {
-    font-family: 'Lato', sans-serif;
+    font-family: Jost, sans-serif;
     font-size: 0.75rem;
-    color: #6A7562; /* Olive Green on beige background */
+    color: #3C4629; /* Olive Green on beige background */
     opacity: 0.8;
 }
 
@@ -2447,7 +2443,7 @@ body.menu-open {
         bottom: 0;
         left: 0;
         width: 100%;
-        background: #F2E5D5;
+        background: #FDFAF4;
         box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.05);
         padding: 12px 20px;
         z-index: 999;
@@ -2476,9 +2472,9 @@ body.menu-open {
     }
     
     .sticky-product-name {
-        font-family: 'Lato', sans-serif;
+        font-family: Jost, sans-serif;
         font-size: 0.8rem;
-        color: #4A4A4A;
+        color: #3C4629;
         margin-bottom: 4px;
         white-space: nowrap;
         overflow: hidden;
@@ -2486,20 +2482,20 @@ body.menu-open {
     }
     
     .sticky-product-price {
-        font-family: 'Playfair Display', serif;
+        font-family: Cormorant, serif;
         font-size: 1rem;
         font-weight: 700;
-        color: #6A7562;
+        color: #3C4629;
     }
     
     .sticky-buy-btn {
-        background: #6A7562;
+        background: #3C4629;
         color: #FFFFFF;
         border: none;
         border-radius: 6px;
         height: 44px;
         padding: 0 24px;
-        font-family: 'Lato', sans-serif;
+        font-family: Jost, sans-serif;
         font-size: 0.9rem;
         font-weight: 600;
         text-transform: uppercase;
@@ -2514,7 +2510,7 @@ body.menu-open {
     }
     
     .sticky-buy-btn:hover {
-        background: #5F6958;
+        background: #2E3620;
         transform: translateY(-1px);
     }
     

@@ -103,12 +103,12 @@
         } else if (ev === 'catalog_clicked') {
             track(ev, { source: el.dataset.source || 'other' });
         } else if (href.indexOf('wa.me') > -1) {
-            var source = el.classList.contains('whatsapp-float') ? 'float'
-                       : el.closest('.hero') ? 'hero'
+            var source = el.classList.contains('lumia-wa') ? 'float'
+                       : el.closest('.lumia-hero') ? 'hero'
                        : el.closest('footer') ? 'footer'
-                       : el.closest('.product-actions') ? 'product' : 'other';
+                       : el.closest('.lumia-pd_actions') ? 'product' : 'other';
             track('whatsapp_clicked', { source: source, page: page() });
-        } else if (/catalog\.html/.test(href) && el.closest('.hero')) {
+        } else if (/catalog\.html/.test(href) && el.closest('.lumia-hero')) {
             track('catalog_clicked', { source: 'hero' });
         }
     }, true);
@@ -125,14 +125,14 @@
         var css = document.createElement('style');
         css.textContent =
             '.lumia-consent{position:fixed;left:16px;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:3000;max-width:420px;' +
-            'background:#FFFFFF;color:#4A4A4A;border:1px solid #DAB79F;border-radius:12px;box-shadow:0 8px 32px rgba(0,0,0,.16);padding:16px;' +
-            'font:400 14px/1.5 Lato,system-ui,sans-serif;display:flex;flex-direction:column;gap:12px}' +
+            'background:#FFFFFF;color:#3C4629;border:1px solid #B0B796;border-radius:12px;box-shadow:0 8px 32px rgba(0,0,0,.16);padding:16px;' +
+            'font:400 14px/1.5 Jost,system-ui,sans-serif;display:flex;flex-direction:column;gap:12px}' +
             '.lumia-consent p{margin:0}' +
             '.lumia-consent div{display:flex;gap:8px;flex-wrap:wrap}' +
             '.lumia-consent button{flex:1;min-width:120px;padding:10px 16px;border-radius:4px;font:inherit;font-size:13px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}' +
-            '.lumia-consent .ok{background:#6A7562;color:#FFFFFF;border:1px solid #6A7562}' +
-            '.lumia-consent .no{background:transparent;color:#6A7562;border:1px solid #6A7562}' +
-            '.lumia-consent button:focus-visible{outline:2px solid #DAB79F;outline-offset:2px}';
+            '.lumia-consent .ok{background:#3C4629;color:#FFFFFF;border:1px solid #3C4629}' +
+            '.lumia-consent .no{background:transparent;color:#3C4629;border:1px solid #3C4629}' +
+            '.lumia-consent button:focus-visible{outline:2px solid #B0B796;outline-offset:2px}';
         document.head.appendChild(css);
 
         var box = document.createElement('div');
